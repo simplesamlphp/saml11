@@ -16,9 +16,9 @@
 
         "psr/clock": "~1.0",
         "psr/log": "~3.0",
-        "simplesamlphp/assert": "~3.0",
-        "simplesamlphp/xml-common": "~3.0",
-        "simplesamlphp/xml-security": "~3.0"
+        "simplesamlphp/assert": "^3.0",
+        "simplesamlphp/xml-common": "^3.2",
+        "simplesamlphp/xml-security": "^3.3"
     },
     "require-dev": {
         "ext-filter": "*",
@@ -26,7 +26,7 @@
 
         "beste/clock": "~3.0",
         "phpunit/phpunit": "^13.3",
-        "simplesamlphp/simplesamlphp-test-framework": "~2"
+        "simplesamlphp/simplesamlphp-test-framework": "^2.0"
     },
     "autoload": {
         "psr-4": {
