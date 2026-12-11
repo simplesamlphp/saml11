@@ -36,6 +36,7 @@ trait CanonicalizableElementTrait
         Transforms $transforms,
         Dom\Element $data,
     ): string {
+        Assert::assertSafeXml($data);
         Assert::maxCount(
             $transforms->getTransform(),
             C::MAX_TRANSFORMS,

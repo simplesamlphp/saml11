@@ -19,7 +19,7 @@
         "psr/clock": "~1.0",
         "psr/log": "~3.0",
         "simplesamlphp/assert": "^3.0",
-        "simplesamlphp/xml-common": "^3.2",
+        "simplesamlphp/xml-common": "^3.3",
         "simplesamlphp/xml-security": "^3.3"
     },
     "require-dev": {
